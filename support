@@ -1,0 +1,81 @@
+# stresscan · 技术支持 / Support
+
+> 信号接入。检测到玩家。
+> 亚历山大已就位 —— 地球 Online 压力辅助系统。
+
+---
+
+## 联系 / Contact
+
+- 邮箱 / Email: 2252170231@qq.com
+- 回复时间 / Response time: 1–3 个工作日 / business days
+
+---
+
+## 这是什么 / What is stresscan
+
+stresscan 把 Apple Watch 变成压力雷达:读取心率变异性 (HRV),实时换算成压力状态,并由系统「亚历山大」全天监测。
+
+stresscan turns your Apple Watch into a stress radar: it reads Heart Rate Variability (HRV), converts it into a live stress level, and the assistant system "ALEX" watches over you all day.
+
+---
+
+## 快速上手 / Getting Started
+
+**中文**
+1. 在 iPhone 和 Apple Watch 上安装 stresscan。
+2. 首次打开手表 App,完成「绑定」引导,授权 HEALTH KIT(读取心率变异性)。
+3. 保持佩戴手表、安静片刻,手表会自动测量 HRV,首页即显示实时压力状态。
+4. 手机端「侦测」查看压力曲线、回溯并记录;「解药」里有减压小游戏。
+
+**English**
+1. Install stresscan on both iPhone and Apple Watch.
+2. Open the watch app, complete the onboarding ("bind"), and grant HEALTH KIT access (to read HRV).
+3. Keep the watch on and stay still for a moment — it measures HRV automatically and the home screen shows your live stress state.
+4. On iPhone, use "Detect" to review/log your stress, and "Antidote" for relief mini-games.
+
+---
+
+## 常见问题 / FAQ
+
+**Q. 首页一直显示「等待数据 / NO DATA」?**
+HRV 由 Apple Watch 在你安静、规律佩戴时自动采样,不是每秒都有。请确保:已授权 HEALTH KIT、手表贴合手腕、佩戴一段时间。也可在「设置 → 演示·模拟数据」先体验各状态。
+*HRV is sampled automatically when you wear the watch calmly — it isn't continuous. Make sure HealthKit is authorized and the watch fits snugly. You can also preview states via Settings → Demo · Mock Data.*
+
+**Q. 数据会上传吗?**
+不会。所有健康数据与记录只保存在你的设备及你自己的 iCloud,绝不上传服务器、不做广告追踪。
+*No. All health data and notes stay on your device and your own iCloud — never uploaded, never used for ad tracking.*
+
+**Q. 手机端看不到代号/编号或记录?**
+手表与手机通过 WatchConnectivity 同步。请保持两台设备配对、蓝牙开启,并都打开过一次 App。
+*Watch and phone sync via WatchConnectivity. Keep them paired, Bluetooth on, and open each app at least once.*
+
+**Q. 语音记录怎么用?**
+手表首页点压力数值切到像素表情,长按表情进入记录模式;首次会请求麦克风权限。语音转文字使用系统听写,音频不离开设备。
+*On the watch home, tap the readout to show the pixel face, then long-press it to enter Record Mode (mic permission requested on first use). Speech-to-text uses system dictation; audio never leaves the device.*
+
+**Q. 体感画圆没反应 / 评分为 0?**
+该功能依赖手表运动传感器,需在真机上抬手画圆;模拟器无传感器。
+*This uses the watch motion sensors — try it on a real device by drawing in the air; simulators have no sensors.*
+
+**Q. 怎么撤销健康数据授权?**
+iPhone「设置 → 隐私与安全性 → 健康 → stresscan」中关闭;或在 iPhone 的「健康」App → 共享 → App 里管理。
+*iPhone Settings → Privacy & Security → Health → stresscan, or via the Health app → Sharing → Apps.*
+
+---
+
+## 兼容性 / Requirements
+
+- iOS 18.0+ / watchOS 11.0+
+- 需要 Apple Watch 读取 HRV / Apple Watch required for HRV
+- 语言 / Languages: 简体中文, English
+
+---
+
+## 隐私 / Privacy
+
+完整隐私政策见 / Full privacy policy: **YOUR_PRIVACY_POLICY_URL**
+
+---
+
+*stresscan © 2026. Have a good run, host. — ALEX*
